@@ -1,6 +1,5 @@
 // Stopwatch Application
-// Author: AI Assistant
-// Description: A functional digital stopwatch with Start, Stop, Reset, and Lap functionality
+//Reset, and Lap functionality
 
 // DOM Element References
 const startBtn = document.getElementById("start-btn");

@@ -2,7 +2,7 @@
 
 A fully functional stopwatch and countdown timer application built with HTML, CSS, and JavaScript featuring a modern, responsive design with both light and dark themes, sound alerts, and dual functionality.
 
-## 🚀 Features
+##  Features
 
 ### Core Features
 - **Dual Mode Operation**: Switch between Stopwatch and Timer modes
@@ -16,7 +16,7 @@ A fully functional stopwatch and countdown timer application built with HTML, CS
 - **Lap Times**: Record and display split times with lap counter
 - **Continuous Operation**: Can run indefinitely
 
-### Timer Features ⭐ NEW
+### Timer Features 
 - **Countdown Timer**: Set custom hours, minutes, and seconds
 - **Visual Alerts**: Warning animations when time is running low
 - **Sound Alarms**: Audible notification when timer reaches zero
@@ -34,7 +34,7 @@ A fully functional stopwatch and countdown timer application built with HTML, CS
 - **Local Storage**: Theme preference saved between sessions
 - **Audio Support**: Web Audio API with fallback for alarm sounds
 
-## 🎮 How to Use
+##  How to Use
 
 ### Mode Selection
 1. **Switch Modes**: Click "Stopwatch" or "Timer" buttons at the top to switch between modes
@@ -46,7 +46,7 @@ A fully functional stopwatch and countdown timer application built with HTML, CS
 3. **Reset**: Click the "Reset" button to set time back to 00:00:00
 4. **Lap**: Click the "Lap" button while running to record split times
 
-### Timer Mode ⏰
+### Timer Mode 
 1. **Set Time**: Enter hours, minutes, and seconds in the input fields
 2. **Set Timer**: Click "Set Timer" to confirm your time setting
 3. **Start**: Click "Start" to begin countdown
@@ -64,7 +64,7 @@ A fully functional stopwatch and countdown timer application built with HTML, CS
 - Press `Ctrl+L` to record a lap time (stopwatch mode only)
 - Press `Ctrl+T` to switch between Timer and Stopwatch modes
 
-## 🏗️ Technical Implementation
+##  Technical Implementation
 
 ### HTML Structure
 - Semantic HTML5 with proper accessibility considerations
@@ -89,7 +89,7 @@ A fully functional stopwatch and countdown timer application built with HTML, CS
 - Error handling and performance optimization
 - Visual feedback system with CSS animations
 
-## 🔊 Sound Features
+##  Sound Features
 
 The timer includes sophisticated sound alerts:
 
@@ -104,14 +104,14 @@ The timer includes sophisticated sound alerts:
 - **Cross-Platform**: Works on all modern browsers
 - **Non-Intrusive**: Only requests permission when needed
 
-## 📱 Responsive Design
+##  Responsive Design
 
 The stopwatch is fully responsive and includes:
 - **Desktop** (>768px): Full-size layout with all features
 - **Tablet** (481px-768px): Medium-size layout with adjusted spacing
 - **Mobile** (<480px): Stacked layout optimized for touch
 
-## 🎨 Theme Support
+##  Theme Support
 
 ### Light Theme
 - Clean white background with subtle shadows
@@ -123,7 +123,7 @@ The stopwatch is fully responsive and includes:
 - Consistent color scheme throughout
 - Reduced eye strain for low-light environments
 
-## 🔧 Files Structure
+##  Files Structure
 
 ```
 stopwathc/
@@ -133,7 +133,7 @@ stopwathc/
 └── README.md       # This documentation
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. Download or clone all files to a folder
 2. Open `index.html` in any modern web browser
@@ -141,7 +141,7 @@ stopwathc/
 
 No additional setup or dependencies required.
 
-## 🌟 Browser Compatibility
+##  Browser Compatibility
 
 - Chrome (recommended)
 - Firefox
@@ -149,21 +149,5 @@ No additional setup or dependencies required.
 - Edge
 - All modern browsers with ES6 support
 
-## 💡 Future Enhancements
 
-Potential improvements for future versions:
-- Multiple simultaneous timers
-- Custom alarm sounds and tones
-- Timer presets for common intervals
-- Export lap times to CSV
-- Voice announcements
-- Custom timer intervals
-- Pomodoro timer functionality
-- PWA (Progressive Web App) support
-- Integration with calendar apps
 
----
-
-**Author**: AI Assistant  
-**Version**: 2.0 (with Timer & Sound Alerts)  
-**Last Updated**: October 2025

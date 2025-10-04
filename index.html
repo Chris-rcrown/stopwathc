@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Theme toggle button -->
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+    
+    <div class="container">
+        <div class="stopwatch">
+            <!-- Mode toggle -->
+            <div class="mode-toggle">
+                <button id="stopwatch-mode" class="mode-btn active">Stopwatch</button>
+                <button id="timer-mode" class="mode-btn">Timer</button>
+            </div>
+            
+            <h1 class="title" id="app-title">Digital Stopwatch</h1>
+            
+            <!-- Timer input section (hidden by default) -->
+            <div class="timer-input" id="timer-input" style="display: none;">
+                <div class="input-group">
+                    <input type="number" id="timer-hours" min="0" max="23" value="0" class="time-input">
+                    <label>Hours</label>
+                </div>
+                <div class="input-group">
+                    <input type="number" id="timer-minutes" min="0" max="59" value="5" class="time-input">
+                    <label>Minutes</label>
+                </div>
+                <div class="input-group">
+                    <input type="number" id="timer-seconds" min="0" max="59" value="0" class="time-input">
+                    <label>Seconds</label>
+                </div>
+            </div>
+            
+            <!-- Time display -->
+            <div class="time-display">
+                <span id="time">00:00:00</span>
+                <span id="milliseconds" class="milliseconds">.000</span>
+            </div>
+            
+            <!-- Control buttons -->
+            <div class="controls">
+                <button id="start-btn" class="btn start-btn">Start</button>
+                <button id="stop-btn" class="btn stop-btn">Stop</button>
+                <button id="reset-btn" class="btn reset-btn">Reset</button>
+                <button id="lap-btn" class="btn lap-btn">Lap</button>
+                <button id="timer-btn" class="btn timer-btn" style="display: none;">Set Timer</button>
+            </div>
+            
+            <!-- Lap times display -->
+            <div class="lap-times">
+                <h3 id="lap-title" class="lap-title">Lap Times</h3>
+                <div id="lap-list" class="lap-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio elements for sound effects -->
+    <audio id="alarm-sound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmYeAzuU2fTNeSsFJnnJ8N+RQQsUYLXq7KlWFAlFnd/xwGgeBzuV2vPOeSulJXrK8N+SQgwVYbPq7KhXEwlGnt/xwmkdbTuW3PTNeSyulJvbKkHG8N6SQQsUYbTq7KpYFAlGnt/yuGgdbzuW3fPOeSuvlJrbKkHH8N+RQQsUYbTr7KtWFAlFnt/xy2kdbT"; base64
+    </audio>
+
+    <script src="index.js"></script>   
+</body>
+</html>
